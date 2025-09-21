@@ -1,4 +1,5 @@
 import { Link, NavLink } from "react-router";
+import Logo from "../Logo";
 
 
 const Navbar = () => {
@@ -17,10 +18,10 @@ const Navbar = () => {
       </li>
       <li>
         <NavLink
-          to="/Posts"
+          to="/articles"
           className={({ isActive }) => isActive ? 'active' : ''}
         >
-          Topics
+          Articles
         </NavLink>
       </li>
      
@@ -68,15 +69,15 @@ const Navbar = () => {
             </div>
             <ul
               tabIndex={0}
-              className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-secondary text-text rounded-box w-52"
+              className="menu bg-gradient-to-br from-[#2c3e50] to-[#4a6580] menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-secondary text-text rounded-box w-52"
             >
               {navLinks}
             </ul>
           </div>
 
           {/* Logo */}
-          <Link className="text-3xl font-bold" to="/">
-            Sobrul's Stat Talk
+          <Link className="" to="/">
+            <Logo></Logo>
           </Link>
          
         </div>
@@ -88,7 +89,7 @@ const Navbar = () => {
 
         {/* Right (User Info or Login Button) */}
         <div className="navbar-end  gap-2">
-         <Link to={'/login'} className="btn">Login</Link>
+         <Link to={'/posts/create'} className="btn">Login</Link>
         </div>
       </div>
     </div>
